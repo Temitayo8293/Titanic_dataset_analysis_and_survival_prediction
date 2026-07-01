@@ -109,9 +109,7 @@ Survived          0.78     0.75     0.76
 | Did Not Survive | 266 | 248 |
 | Survived | 152 | 170 |
 
-### Interpretation
-- Model predicts more survivors 
-- Slight bias toward survival prediction
+
 
 ## Possible future improvements
 
