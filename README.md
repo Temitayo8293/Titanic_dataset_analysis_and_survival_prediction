@@ -1,8 +1,6 @@
 # Titanic_dataset_analysis_and_survival_prediction
 A brief analysis and prediction of the titanic dataset
 
-# Titanic Survival Prediction (Logistic Regression)
-
 ## Project Overview
 This project aims to predict passenger survival on the Titanic dataset using machine learning. Multiple models were evaluated, with **Logistic Regression emerging as the best-performing model** due to its strong generalisation on this small, structured dataset.
 
